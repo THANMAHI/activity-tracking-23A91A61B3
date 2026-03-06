@@ -1,0 +1,25 @@
+# --- Java / Maven ---
+target/
+*.jar
+*.war
+*.ear
+
+# --- Docker ---
+.env
+# Keep .env.example tracked, but ignore the actual .env file
+
+# --- IDE specific ---
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+bin/
+
+# --- Operating System ---
+DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
